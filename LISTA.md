@@ -1,0 +1,358 @@
+# Áudios
+
+- Na raiz, com `gm_x7q_`: os arquivos que sobem para o Roblox (músicas, efeitos longos, `sfx_folha_1..4` com todos os efeitos curtos, `ship_voz_1..5` com todas as falas).
+- `efeitos/`: cada efeito separado, um arquivo por variação.
+- `falas/`: cada fala separada.
+
+## Efeitos (171 sons, 468 arquivos)
+
+- anuncio: 3
+- arcade: 2 (contínuo)
+- areia_escorre: 3
+- areia_pneu: 1 (contínuo)
+- armario: 3
+- bar: 2 (contínuo)
+- barreira: 3
+- batida_casco: 3
+- boca_gruda: 3
+- bolhas: 3
+- broca_morde: 2 (contínuo)
+- broca_trava: 3
+- buzina: 3
+- cabo: 3
+- cacos: 3
+- cafe: 3
+- caixa_abre: 3
+- caixa_premio: 3
+- caixa_tique: 3
+- cama: 3
+- caminhao: 2 (contínuo)
+- capacete_poe: 3
+- capacete_tira: 3
+- capsula_sobe: 3
+- carga_solta: 3
+- casco_geme: 3
+- casco_range: 3
+- casco_velho: 2 (contínuo)
+- caverna: 2 (contínuo)
+- chacoalha: 3
+- chamada_abre: 3
+- chamada_erro: 3
+- chamada_pronta: 3
+- chamada_tecla: 3
+- chapa_estala: 3
+- chuva: 2 (contínuo)
+- chuveiro: 2 (contínuo)
+- compra: 3
+- coracao: 2 (contínuo)
+- corpo_rola: 3
+- correia: 2 (contínuo)
+- correntes: 3
+- corte_ar: 2 (contínuo)
+- corte_pedra: 2 (contínuo)
+- cristal_canta: 3
+- cristal_estoura: 3
+- curativo: 3
+- derrapa: 3
+- descanso_abre: 3
+- descanso_crava: 3
+- descanso_estica: 3
+- drone: 2 (contínuo)
+- elevador: 2 (contínuo)
+- escotilha: 2
+- esforco: 3
+- explosao: 3
+- fogueira: 2 (contínuo)
+- foto: 3
+- freio_ar: 3
+- garra: 3
+- garrafa: 3
+- gas_vaza: 2 (contínuo)
+- gigante_esteira: 2 (contínuo)
+- gigante_roda: 2 (contínuo)
+- guincho: 3
+- hangar: 2 (contínuo)
+- holograma: 3
+- jipe: 2 (contínuo)
+- jipe_liga: 3
+- jorra: 3
+- lastro: 3
+- luz_uv: 3
+- maleta: 3
+- mangueira: 2 (contínuo)
+- mapa: 3
+- mar_perto: 2 (contínuo)
+- mergulha: 3
+- mochila: 3
+- moedas: 3
+- morro_desaba: 3
+- motor_desliga: 3
+- multidao: 2 (contínuo)
+- nave_assenta: 3
+- nave_decola: 3
+- nave_voa: 2 (contínuo)
+- nivel: 3
+- oficina: 2 (contínuo)
+- onda_quebra: 3
+- onda_ronco: 2 (contínuo)
+- painel_treme: 3
+- pano: 2 (contínuo)
+- parede_areia: 3
+- passo_agua: 3
+- passo_areia: 3
+- passo_escada: 3
+- passo_metal: 3
+- passo_pedra: 3
+- passo_piso: 3
+- pedra_agua: 3
+- pedra_bocal: 3
+- pedra_rola: 3
+- pega_item: 3
+- perfuratriz: 2 (contínuo)
+- placa_solta: 3
+- porta_ar: 3
+- pouso_pesado: 3
+- pulo: 3
+- queda_agua: 3
+- queda_ceu: 3
+- queda_feia: 3
+- queda_leve: 3
+- queda_pesada: 3
+- radio: 3
+- raio_longe: 3
+- raio_perto: 3
+- rampa: 3
+- rebite: 3
+- recarrega_ar: 3
+- relogio: 3
+- remendo: 3
+- resgate: 2 (contínuo)
+- respira: 2 (contínuo)
+- respira_forte: 2 (contínuo)
+- robo: 3
+- robo_bravo: 3
+- robo_curioso: 3
+- robo_feliz: 3
+- robo_nao: 3
+- robo_oi: 3
+- robo_pensa: 3
+- robo_ri: 3
+- robo_sono: 3
+- robo_susto: 3
+- robo_tchau: 3
+- robo_vendeu: 3
+- sai_agua: 3
+- sal: 3
+- senta: 3
+- sinalizador: 3
+- sirene: 3
+- solda: 2 (contínuo)
+- solta_item: 3
+- sonar: 3
+- sub_motor: 2 (contínuo)
+- subagua: 2 (contínuo)
+- sugar: 2 (contínuo)
+- superaquece: 3
+- tanque_cheio: 3
+- tela_liga: 3
+- tempestade_areia: 2 (contínuo)
+- terra_solta: 3
+- teto_desaba: 3
+- torre_luz: 3
+- traje: 3
+- trem: 2 (contínuo)
+- trem_chega: 3
+- tremor: 2 (contínuo)
+- troca_modo: 3
+- tunel_motor: 2 (contínuo)
+- tunel_rocha: 2 (contínuo)
+- ui_abre: 3
+- ui_aviso: 3
+- ui_clique: 3
+- ui_erro: 3
+- ui_fecha: 3
+- ui_passa: 3
+- varredura: 3
+- ventila: 2 (contínuo)
+- vento_areia: 2 (contínuo)
+- vidro_treme: 3
+- visor: 3
+
+## Falas (176)
+
+- avisos_capsula_desce
+- avisos_capsula_sobe
+- avisos_carga_cheia
+- avisos_comb_baixo
+- avisos_comb_critico
+- avisos_comb_meio
+- avisos_gas
+- avisos_maq_dano
+- avisos_maq_perdida
+- avisos_onda
+- avisos_onda2
+- avisos_oxigenio
+- avisos_rocha_dura
+- chama_barrier
+- chama_borer
+- chama_drill
+- chama_jeep
+- chama_landed
+- chama_nowhere
+- chama_oxygen
+- chama_pod
+- chama_rescue
+- chama_rescued
+- chama_scout
+- chama_sub
+- chama_tanker
+- chama_tower
+- chama_used
+- chama_wave
+- chama_wheel
+- chama_wrong
+- curta_achei
+- curta_ainda_ai
+- curta_anotado
+- curta_atras
+- curta_cuidado
+- curta_interessante
+- curta_muito_bem
+- curta_nao
+- curta_nao_atendeu
+- curta_preocupa
+- curta_sim
+- curta_voltou
+- dano_1
+- dano_2
+- dano_3
+- dano_4
+- dano_5
+- dano_6
+- dano_7
+- devolve_1
+- devolve_2
+- estavel_1
+- estavel_2
+- estavel_3
+- fere_head_1
+- fere_head_2
+- fere_hose_1
+- fere_hose_2
+- fere_joint_1
+- fere_leg_1
+- fere_leg_2
+- fere_ribs_1
+- fere_ribs_2
+- fere_shoulder_1
+- fere_visor_1
+- fere_visor_2
+- ferramenta_cortar
+- ferramenta_multi
+- ferramenta_oxigenio
+- ferramenta_perfurar
+- ferramenta_rocha
+- ferramenta_sugar
+- fim_1
+- fim_2
+- fim_3
+- grave_1
+- grave_2
+- grave_3
+- grave_4
+- hangar_aceita
+- hangar_apresenta
+- hangar_contrato
+- hangar_promessa
+- longe_1
+- longe_2
+- maquinas_amigo
+- maquinas_amigo_pilota
+- maquinas_conserto
+- maquinas_danificada
+- maquinas_drone
+- maquinas_escavadeira
+- maquinas_jipe
+- missao_bonito
+- missao_caverna
+- missao_cristal
+- missao_desaba
+- missao_hidrogenio
+- missao_liquido
+- missao_longe
+- missao_parede
+- missao_veio
+- onda_1min
+- onda_2min
+- onda_30s
+- onda_3min
+- onda_atrasada
+- onda_cedo
+- onda_combustivel
+- onda_conte
+- onda_horizonte
+- onda_rapido
+- onda_sair
+- onda_salvos
+- orbita_1
+- orbita_2
+- orbita_3
+- orbita_4
+- preso_acordou
+- preso_clausula
+- preso_fico
+- preso_vazio
+- queda_1
+- queda_2
+- queda_3
+- sigla_explica
+- sigla_r1
+- sigla_r2
+- tel2_piada
+- tel2_piada_r1
+- tel2_piada_r2
+- tel2_rico
+- tel2_rico_r1
+- tel2_rico_r2
+- tel2_rico_r3
+- tel2_silencio
+- tel2_silencio_r1
+- tel2_silencio_r2
+- tel2_trabalho
+- tel2_trabalho_r1
+- tel2_trabalho_r2
+- tel2_trabalho_r3
+- tel_espera
+- tel_espera_r1
+- tel_espera_r2
+- tel_espera_r3
+- tel_idade
+- tel_idade_r1
+- tel_idade_r2
+- tel_idade_r3
+- tel_pagina
+- tel_pagina_r1
+- tel_pagina_r2
+- tel_perna
+- tel_perna_r1
+- tel_perna_r2
+- tempo_1
+- tempo_2
+- tempo_3
+- tempo_4
+- transfere_1
+- transfere_2
+- transfere_3
+- volta_1
+- volta_2
+- volta_3
+- volta_4
+- volta_completo
+- volta_esperei
+- volta_tempo
+- volta_vender
+- voo_devagar
+- voo_entrar
+- voo_orbita
+- voo_pousou
+- voo_scanner
